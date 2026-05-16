@@ -1,5 +1,11 @@
 # Tecmo Bowl-style Game — Task Breakdown
 
+## Current status
+- ✅ Local Next.js + TypeScript project created at `~/code/tecmo`
+- ✅ Task list created and committed locally
+- ✅ Initial playable shell started (canvas + movement + basic field render)
+- ⏳ GitHub repo/issues pending when remote creation is unblocked
+
 ## 1) Project bootstrap and standards
 - Configure repo metadata, branch strategy, labels, and issue templates.
 - Add README with goals, stack, and run instructions.
